@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172d2a">
+  <meta name="description" content="A calmer, clearer way for healthcare professionals to prepare for the OET.">
+  <title>Carefully — OET Study Companion</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <a class="brand" href="#home" aria-label="Carefully home"><span class="brand-mark">✳</span><span>carefully<span class="brand-dot">.</span><small>OET STUDY COMPANION</small></span></a>
+      <div class="side-label">YOUR STUDY SPACE</div>
+      <nav id="navigation" aria-label="Study navigation"></nav>
+      <div class="sidebar-bottom">
+        <div class="side-progress-label"><span>YOUR PROGRESS</span><strong id="side-percent">0%</strong></div>
+        <div class="progress-track"><div id="side-progress"></div></div>
+        <p id="side-count">0 of 7 chapters reviewed</p>
+        <button id="reset-progress" class="reset-button">Reset progress</button>
+      </div>
+    </aside>
+    <main>
+      <header class="topbar"><div><span class="mobile-brand">✳ carefully.</span><span class="top-path">YOUR STUDY SPACE <span>/</span> <b id="breadcrumb">Overview</b></span></div><span class="top-pill"><span></span> YOUR PERSONAL STUDY SPACE</span></header>
+      <div id="app-content" class="content" aria-live="polite"></div>
+      <footer>Independent study resource based on the 2024 OET Teachers Handbook. Not affiliated with or endorsed by OET. <a href="https://oet.com/ready" target="_blank" rel="noopener noreferrer">Official OET resources ↗</a></footer>
+    </main>
+  </div>
+</body>
+</html>
